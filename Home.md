@@ -23,17 +23,21 @@ To see some results of the approaches used refer under master:
 ***
 <table>
   <tr>
-    <th>Input</th>
+    <th>Individual Dune Input</th>
     <th>Output</th>
   </tr>
   <tr>
     <td>
-     <img src="https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/blob/master/Approach%231%20-%20ML%20classifier/SOME%20TEST%20RESULTS/4.png" height="400" width="400">
+     <img src="https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/blob/master/Approach%231%20-%20ML%20classifier/SOME%20TEST%20RESULTS/4.png" height="250" width="250">
     </td>
     <td>
-     <img src="https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/blob/master/Approach%231%20-%20ML%20classifier/SOME%20TEST%20RESULTS/4_circle_pd2_100px.png" height="400" width="400">
+     <img src="https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/blob/master/Approach%231%20-%20ML%20classifier/SOME%20TEST%20RESULTS/4_circle_pd2_100px.png" height="250" width="250">
     </td>
   </tr>
 </table>
+***
+Complete dune field:
+
+
 
 
