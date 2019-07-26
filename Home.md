@@ -17,7 +17,7 @@ The present study approaches the problem from both Machine Learning's and Artifi
 In the Machine learning(ML) approach, simple texture detection by Local Binary Patterns was employed to highlight and differentiate dunes on Mars from the rest of the terrain by use of a simple K nearest neighbour classifier. The Artificial Intelligence(AI) approach makes use of a simple Neural Network Classifier to replace the K nearest neighbour classifier which yields approximately same results as the ML approach. As our Final approach under AI, We apply semantic segmentation for predicting dune segments in a dune field by use of a standard U-NET. Segmentation based approach clearly provides better and faster results as compared to the simple Machine classifier but requires more or less homogeneous dune fields and careful training of the Network.
 ***
 To see some results of the approaches used refer under master:
-* 'Approach#1 - ML classifier/SOME TEST RESULTS'
-* 'Approach#3 - U-NET Segmentation/SOME TEST RESULTS'
+* '[ML based classifier results](https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/tree/master/Approach%231%20-%20ML%20classifier/SOME%20TEST%20RESULTS)'
+* '[U-NET Segmentation results](https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/tree/master/Approach%233%20-%20U-NET%20Segmentation/SOME%20TEST%20RESULTS)'
 
 
