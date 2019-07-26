@@ -20,4 +20,22 @@ To see some results of the approaches used refer under master:
 * '[ML based classifier results](https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/tree/master/Approach%231%20-%20ML%20classifier/SOME%20TEST%20RESULTS)'
 * '[U-NET Segmentation results](https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/tree/master/Approach%233%20-%20U-NET%20Segmentation/SOME%20TEST%20RESULTS)'
 
+***
+<table>
+  <tr>
+    <th>Input</th>
+    <th>Output</th>
+  </tr>
+  <tr>
+    <td>
+     <img src="https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/blob/master/Approach%231%20- 
+     %20ML%20classifier/SOME%20TEST%20RESULTS/4.png" height="400" width="400">
+    </td>
+    <td>
+     <img src="https://github.com/ViditLohia/Sand-Dune-Detection-On-MARS/blob/master/Approach%231%20- 
+     %20ML%20classifier/SOME%20TEST%20RESULTS/4.png" height="400" width="400">
+    </td>
+  </tr>
+</table>
+
 
