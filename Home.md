@@ -14,9 +14,8 @@ or semi-automatic techniques till now.
 
 The present study approaches the problem from both Machine Learning's and Artificial Intelligence's perspective. Both approaches were tested and applied on a Martian dune field image provided from NASA'S HiRISE Mars Reconnaissance Orbiter (MRO). 
 
-In the machine learning approach, simple texture detection by Local Binary
-Patterns was employed to highlight and differentiate dunes on Mars from the rest of the terrain
-by use of a simple K nearest neighbour classifier. 
-
-The Artificial Intelligence approach makes use of a simple Neural Network Classifier to replace the K nearest neighbour classifier. As our Final approach, We apply semantic segmentation for predicting dune segments in a dune field by use of a standard U-NET. Segmentation based approach clearly provides better and faster results as compared to the simple Machine classifier but requires more or less homogeneous dune fields and careful training of the Neural Networks.
+In the Machine learning(ML) approach, simple texture detection by Local Binary Patterns was employed to highlight and differentiate dunes on Mars from the rest of the terrain by use of a simple K nearest neighbour classifier. The Artificial Intelligence(AI) approach makes use of a simple Neural Network Classifier to replace the K nearest neighbour classifier which yields approximately same results as the ML approach. As our Final approach under AI, We apply semantic segmentation for predicting dune segments in a dune field by use of a standard U-NET. Segmentation based approach clearly provides better and faster results as compared to the simple Machine classifier but requires more or less homogeneous dune fields and careful training of the Network.
 ***
+Some Results:
+
+
